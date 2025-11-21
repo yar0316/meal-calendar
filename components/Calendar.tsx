@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import { format, startOfMonth, endOfMonth, eachDayOfInterval, isSameMonth, isSameDay, addMonths, subMonths } from 'date-fns'
 import { ChevronLeft, ChevronRight, Plus } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
-import { MealModal } from './MealModal'
+import { MealModal } from '@/components/MealModal'
 
 type Meal = {
   id: number
